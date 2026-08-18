@@ -12,7 +12,7 @@
 
 I'm a passionate Web3 enthusiast diving into the blockchain revolution. As a 3rd year college student, I'm exploring decentralized technologies and building projects that leverage the power of blockchain. My goal is to contribute meaningful solutions to the Web3 ecosystem and master smart contract development.
 
-**Location:** Kolkata, West Bengal, India 🇮🇳
+**Location:** Delhi, India 🇮🇳
 
 ---
 
